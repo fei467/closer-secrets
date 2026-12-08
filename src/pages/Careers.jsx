@@ -521,7 +521,7 @@ function ApplicationSection() {
       phone: form.phone.value,
       state: form.state.value,
       country: form.country.value,
-      timezoneAvailability: form.timezonAvailability.value,
+      timezoneAvailability: form.timezoneAvailability.value,
       message: form.experience.value,
       resumeLink: form.resumeLink.value,
       source: "Careers",
